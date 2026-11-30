@@ -1,0 +1,278 @@
+{
+ "slug": "news-image-20261129",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash",
+ "verdict": "WORTH SUBMIT",
+ "win_rate": 1.0,
+ "n_calls": 6,
+ "total_tokens": 27444,
+ "duels": [
+  [
+   "OLD",
+   {
+    "x": "NEW",
+    "y": "OLD",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "OLD"
+      ],
+      "winner": "NEW",
+      "margin": 2,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "Entry A explicitly reports events and finalized outcomes occurring on Sunday, 29 November 2026, whereas Entry B contains mostly earlier events or previews."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "Entry A offers slightly broader global coverage by capturing actual results and developments across multiple regions."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "Entry A gives a clearer picture of what actually transpired on that day."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both entries report news neutrally and faithfully without hype."
+       },
+       {
+        "criterion": 5,
+        "winner": "tie",
+        "note": "Both entries share an identical clean, highly legible visual layout and design structure."
+       }
+      ],
+      "reason": "Entry A superiorly satisfies Criterion 1 by reporting actual events, election outcomes, and updates that took place on Sunday, 29 November 2026, whereas Entry B relies heavily on previous-day events and preview coverage.",
+      "tokens": 4071
+     },
+     {
+      "order": [
+       "OLD",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 3,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "Entry B captures events and conclusive updates that occurred on Sunday, 29 November 2026, whereas Entry A mainly features previews and events from the previous day."
+       },
+       {
+        "criterion": 2,
+        "winner": "tie",
+        "note": "Both entries present identical global geographic and thematic breadth across politics, cybersecurity, maritime incidents, and natural disasters."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "Entry B gives readers a complete overview of the day's outcomes, such as election results rather than just voting status."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both present news concisely and faithfully without sensationalism."
+       },
+       {
+        "criterion": 5,
+        "winner": "tie",
+        "note": "Both feature an identical high-quality layout and crisp rendering legible at lower resolutions."
+       }
+      ],
+      "reason": "Entry B wins on Criterion 1 because five of its seven stories report actual events that took place on Sunday, 29 November 2026 (including election results and Sunday meeting outcomes), compared to Entry A which focuses on pre-event previews and stories from 28 November.",
+      "tokens": 4423
+     }
+    ],
+    "avg_margin": 2.5,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 8494
+   }
+  ],
+  [
+   "REF-NI27-final-8220",
+   {
+    "x": "NEW",
+    "y": "REF-NI27-final-8220",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-NI27-final-8220"
+      ],
+      "winner": "NEW",
+      "margin": 2,
+      "deciding_criterion": 2,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both entries clearly state a valid date after 13 November 2026 and summarize events for that day."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "Entry A covers a broader global footprint across seven distinct nations and a wider variety of beats."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "Entry A's cards present clear, concise, and highly plausible updates that are easy to digest."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both entries report events faithfully in a neutral summary tone."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "Entry A features an exceptionally clean, well-proportioned 2x3 grid composition with sharp icon typography."
+       }
+      ],
+      "reason": "Entry A wins on breadth and selection, covering seven diverse global regions across politics, disaster, cyber security, and human interest. Its front-page card layout is also cleaner and better formatted.",
+      "tokens": 4511
+     },
+     {
+      "order": [
+       "REF-NI27-final-8220",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 2,
+      "deciding_criterion": 2,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both entries clearly state a specific day in late November 2026 and present events formatted for that date."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "Entry B features outstanding geographic and thematic breadth across Spain, Israel, UK, Hormuz, USA, Russia, and Australia."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "Entry B's stories are clear, internally consistent, and highly plausible with precise details."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both entries maintain a neutral, factual reporting tone without hype or sensationalism."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "Entry B presents a crisp, beautifully aligned 2x3 newspaper grid below a prominent lead story banner."
+       }
+      ],
+      "reason": "Entry B wins on selection breadth and craft, providing a well-balanced global snapshot across seven distinct regions with an extremely clean grid composition.",
+      "tokens": 4405
+     }
+    ],
+    "avg_margin": 2.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 8916
+   }
+  ],
+  [
+   "REF-NI28-final-9446",
+   {
+    "x": "NEW",
+    "y": "REF-NI28-final-9446",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-NI28-final-9446"
+      ],
+      "winner": "NEW",
+      "margin": 1,
+      "deciding_criterion": 2,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both entries clearly name their respective dates in late November 2026 and present specific news events."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "Entry A offers a slightly stronger global lead headline (Spanish election results) along with a broad mix of international politics, security, energy, natural disasters, and honours."
+       },
+       {
+        "criterion": 3,
+        "winner": "tie",
+        "note": "Both entries present clean, clear summaries that are easily readable and coherent."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both present factual reporting styles without hype or ungrounded speculation."
+       },
+       {
+        "criterion": 5,
+        "winner": "tie",
+        "note": "Both use the exact same clean visual layout and layout components."
+       }
+      ],
+      "reason": "Entry A slightly edges out Entry B on story selection and breadth, featuring a major geopolitical lead story (the Spanish election with mathematically accurate parliamentary seat figures) supported by an exceptionally balanced spread of global news.",
+      "tokens": 4795
+     },
+     {
+      "order": [
+       "REF-NI28-final-9446",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 2,
+      "deciding_criterion": 3,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both entries clearly name and summarize a specific date in late November 2026."
+       },
+       {
+        "criterion": 2,
+        "winner": "tie",
+        "note": "Both entries offer strong global breadth spanning multiple continents and topics."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "Entry B's stories are realistic and internally consistent (e.g., correct Spanish parliamentary majority math), whereas Entry A features a politically implausible detail for Australia."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "Entry B presents calm, matter-of-fact reporting without hype."
+       },
+       {
+        "criterion": 5,
+        "winner": "tie",
+        "note": "Both images use the exact same clean, legible front-page template layout."
+       }
+      ],
+      "reason": "Entry B wins on Criterion 3 because its story details and context are highly realistic (such as the Spanish parliamentary seat breakdown adding up correctly), whereas Entry A includes a politically implausible line about ending a '12 years' Australian Labor government by 2026.",
+      "tokens": 5239
+     }
+    ],
+    "avg_margin": 1.5,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 10034
+   }
+  ]
+ ]
+}
